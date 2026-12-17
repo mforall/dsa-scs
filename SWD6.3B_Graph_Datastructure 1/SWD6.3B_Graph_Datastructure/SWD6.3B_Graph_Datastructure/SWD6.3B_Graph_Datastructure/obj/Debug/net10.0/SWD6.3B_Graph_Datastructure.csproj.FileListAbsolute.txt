@@ -1,0 +1,15 @@
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\bin\Debug\net10.0\SWD6.3B_Graph_Datastructure.exe
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\bin\Debug\net10.0\SWD6.3B_Graph_Datastructure.deps.json
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\bin\Debug\net10.0\SWD6.3B_Graph_Datastructure.runtimeconfig.json
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\bin\Debug\net10.0\SWD6.3B_Graph_Datastructure.dll
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\bin\Debug\net10.0\SWD6.3B_Graph_Datastructure.pdb
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\obj\Debug\net10.0\SWD6.3B_Graph_Datastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\obj\Debug\net10.0\SWD6.3B_Graph_Datastructure.AssemblyInfoInputs.cache
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\obj\Debug\net10.0\SWD6.3B_Graph_Datastructure.AssemblyInfo.cs
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\obj\Debug\net10.0\SWD6.3B_Graph_Datastructure.csproj.CoreCompileInputs.cache
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\obj\Debug\net10.0\SWD6.3B_Graph_Datastructure.dll
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\obj\Debug\net10.0\refint\SWD6.3B_Graph_Datastructure.dll
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\obj\Debug\net10.0\SWD6.3B_Graph_Datastructure.pdb
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\obj\Debug\net10.0\SWD6.3B_Graph_Datastructure.genruntimeconfig.cache
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\obj\Debug\net10.0\ref\SWD6.3B_Graph_Datastructure.dll
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\SWD6.3B_Graph_Datastructure\obj\Debug\net10.0\SWD6.3B_.EE43F1A5.Up2Date

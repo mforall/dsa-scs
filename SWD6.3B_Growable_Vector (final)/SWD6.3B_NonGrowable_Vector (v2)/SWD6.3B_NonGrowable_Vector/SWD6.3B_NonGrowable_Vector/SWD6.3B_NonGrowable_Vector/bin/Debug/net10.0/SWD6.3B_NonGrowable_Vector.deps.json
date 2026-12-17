@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SWD6.3B_NonGrowable_Vector/1.0.0": {
+        "runtime": {
+          "SWD6.3B_NonGrowable_Vector.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SWD6.3B_NonGrowable_Vector/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
