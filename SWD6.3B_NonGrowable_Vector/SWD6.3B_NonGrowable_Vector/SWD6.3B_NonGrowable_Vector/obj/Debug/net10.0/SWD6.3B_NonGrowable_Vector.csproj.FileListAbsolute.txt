@@ -1,0 +1,14 @@
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\bin\Debug\net10.0\SWD6.3B_NonGrowable_Vector.exe
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\bin\Debug\net10.0\SWD6.3B_NonGrowable_Vector.deps.json
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\bin\Debug\net10.0\SWD6.3B_NonGrowable_Vector.runtimeconfig.json
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\bin\Debug\net10.0\SWD6.3B_NonGrowable_Vector.dll
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\bin\Debug\net10.0\SWD6.3B_NonGrowable_Vector.pdb
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\obj\Debug\net10.0\SWD6.3B_NonGrowable_Vector.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\obj\Debug\net10.0\SWD6.3B_NonGrowable_Vector.AssemblyInfoInputs.cache
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\obj\Debug\net10.0\SWD6.3B_NonGrowable_Vector.AssemblyInfo.cs
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\obj\Debug\net10.0\SWD6.3B_NonGrowable_Vector.csproj.CoreCompileInputs.cache
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\obj\Debug\net10.0\SWD6.3B_NonGrowable_Vector.dll
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\obj\Debug\net10.0\refint\SWD6.3B_NonGrowable_Vector.dll
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\obj\Debug\net10.0\SWD6.3B_NonGrowable_Vector.pdb
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\obj\Debug\net10.0\SWD6.3B_NonGrowable_Vector.genruntimeconfig.cache
+C:\Users\KassandraCalleja\Downloads\SWD6.3B_NonGrowable_Vector\SWD6.3B_NonGrowable_Vector\obj\Debug\net10.0\ref\SWD6.3B_NonGrowable_Vector.dll
