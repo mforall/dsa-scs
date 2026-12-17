@@ -1,0 +1,7 @@
+C:\Users\acort\source\repos\MonteCarloGaltonBoardSimulation\MonteCarloGaltonBoardSimulation\bin\Debug\MonteCarloGaltonBoardSimulation.exe.config
+C:\Users\acort\source\repos\MonteCarloGaltonBoardSimulation\MonteCarloGaltonBoardSimulation\bin\Debug\MonteCarloGaltonBoardSimulation.exe
+C:\Users\acort\source\repos\MonteCarloGaltonBoardSimulation\MonteCarloGaltonBoardSimulation\bin\Debug\MonteCarloGaltonBoardSimulation.pdb
+C:\Users\acort\source\repos\MonteCarloGaltonBoardSimulation\MonteCarloGaltonBoardSimulation\obj\Debug\MonteCarloGaltonBoardSimulation.csprojAssemblyReference.cache
+C:\Users\acort\source\repos\MonteCarloGaltonBoardSimulation\MonteCarloGaltonBoardSimulation\obj\Debug\MonteCarloGaltonBoardSimulation.csproj.CoreCompileInputs.cache
+C:\Users\acort\source\repos\MonteCarloGaltonBoardSimulation\MonteCarloGaltonBoardSimulation\obj\Debug\MonteCarloGaltonBoardSimulation.exe
+C:\Users\acort\source\repos\MonteCarloGaltonBoardSimulation\MonteCarloGaltonBoardSimulation\obj\Debug\MonteCarloGaltonBoardSimulation.pdb

@@ -1,0 +1,6 @@
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\CoinTossRV\CoinTossRV\bin\Debug\CoinTossRV.exe.config
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\CoinTossRV\CoinTossRV\bin\Debug\CoinTossRV.exe
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\CoinTossRV\CoinTossRV\bin\Debug\CoinTossRV.pdb
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\CoinTossRV\CoinTossRV\obj\Debug\CoinTossRV.csprojResolveAssemblyReference.cache
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\CoinTossRV\CoinTossRV\obj\Debug\CoinTossRV.exe
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\CoinTossRV\CoinTossRV\obj\Debug\CoinTossRV.pdb

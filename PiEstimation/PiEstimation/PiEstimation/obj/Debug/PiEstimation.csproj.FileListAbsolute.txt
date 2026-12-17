@@ -1,0 +1,6 @@
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\PiEstimation\PiEstimation\bin\Debug\PiEstimation.exe.config
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\PiEstimation\PiEstimation\bin\Debug\PiEstimation.exe
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\PiEstimation\PiEstimation\bin\Debug\PiEstimation.pdb
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\PiEstimation\PiEstimation\obj\Debug\PiEstimation.csprojResolveAssemblyReference.cache
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\PiEstimation\PiEstimation\obj\Debug\PiEstimation.exe
+\\main\lect_redir$\andrewc\mydocs\visual studio 2017\Projects\PiEstimation\PiEstimation\obj\Debug\PiEstimation.pdb
